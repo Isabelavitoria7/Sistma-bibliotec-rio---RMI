@@ -1,0 +1,3 @@
+CREATE DATABASE IF NOT EXISTS BibliotecaDB;
+
+USE BibliotecaDB;
